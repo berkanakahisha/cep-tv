@@ -21,7 +21,7 @@ M3U dosyanı, özel kanal adreslerini veya parolanı GitHub'a yükleme. Depo yal
 - Yalnızca HTTPS medya adreslerine izin verilir; HTTP adresleri otomatik değiştirilmez. HTTPS yayınlarının alt parçaları da HTTPS olmalıdır.
 - Liste dosyası kullanmak CORS gerektiren liste indirmesini ortadan kaldırır; video erişim/biçim sınırlarını ortadan kaldırmaz. GitHub Pages proxy veya video dönüştürücü değildir.
 - Doğrudan MPEG-TS ve özel HTTP başlıkları isteyen yayınlar için uygun değildir. Sağlayıcıdan HTTPS HLS iste.
-- En fazla 20 MB liste; kanal sonuçları 100'er gösterilir.
+- Sabit dosya boyutu sınırı yoktur; kullanılabilir telefon belleği sınırdır. Kanal sonuçları 100'er gösterilir.
 - CarPlay sistem kısıtlarını aşma işlevi içermez. Video yalnızca park hâlinde kullanılmalıdır.
 
 ## Kontrol
