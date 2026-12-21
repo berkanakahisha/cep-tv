@@ -3,3 +3,4 @@
 .library-head label:not(.upload){flex-basis:100%;margin-bottom:0}
 .url-row{display:flex;gap:8px;flex-basis:100%}
 .url-row input{flex:1;min-width:0}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:16px}.types button{min-height:44px;padding:8px 6px;font-size:15px;font-weight:650}.types button small{display:block;font-size:12px;font-weight:400;color:var(--muted)}.types button[aria-pressed=true]{background:var(--accent);color:#11200b;border-color:var(--accent)}.types button[aria-pressed=true] small{color:#2c4a1c}#saved{font-size:13px;color:var(--muted);margin:6px 0 0;flex-basis:100%}
